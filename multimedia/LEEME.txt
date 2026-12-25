@@ -1,0 +1,3 @@
+Coloca aquí tu MP4 optimizado con el nombre fondo.mp4.
+Opcional: fondo.webp como imagen de respaldo (preferiblemente estática).
+El archivo fondo-global.js permite cambiar las rutas o usar solo una imagen.

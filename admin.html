@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>AndesTravel | Administración</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="admin.css?v=1.8.0">
+    </head>
+    <body class="admin-site">
+        <header>
+            <strong class="brand">AndesTravel · Administración</strong>
+            <div class="admin-header-actions"><button id="preview-open" type="button" hidden>Mostrar vista del sitio web ↗</button></div>
+        </header>
+        <section id="login">
+            <h2>Iniciar sesión</h2>
+            <form id="login-form" method="post">
+                <label>
+                    Correo
+                    <input type="email" name="email" required>
+                </label>
+                <label>
+                    Contraseña
+                    <input type="password" name="password" required>
+                </label>
+                <button>Ingresar</button>
+            </form>
+        </section>
+        <p id="status" role="status"></p>
+        <div id="panel" class="admin-layout" hidden>
+            <aside class="sidebar" id="menu"></aside>
+            <main class="workspace">
+                <h2 id="heading"></h2>
+                <div id="records" class="records"></div>
+                <form id="editor" hidden></form>
+            </main>
+        </div>
+        <dialog id="preview-dialog" aria-label="Vista previa de la página pública"><div class="preview-banner">Vista previa · Sesión de administración</div><iframe id="preview-frame" title="Vista previa de AndesTravel" src="about:blank"></iframe><button id="preview-close" type="button">← Volver al panel de administrador</button></dialog>
+        <script type="module">
+import('./admin.js?v=1.8.0').catch(error => {
+  console.error('AndesTravel: error de inicialización', error);
+  document.getElementById('status').textContent = 'No se pudo iniciar AndesTravel: ' + error.message;
+});
+</script>
+    </body>
+</html>
