@@ -1,7 +1,7 @@
 // Fondo global independiente por tema. Rutas relativas a index.html.
 const FONDOS = {
   pino: { tipo: 'video', video: '', imagen: 'multimedia/IMG_1864.JPG' },
-  noche: { tipo: 'video', video: 'multimedia/A1EF0B9D-62E5-43E6-8839-FE74CDF01BF0.mp4', imagen: '' }
+  noche: { tipo: 'video', video: 'multimedia/A1EF0B9D-62E5-43E6-8839-FE74CDF01BF0.mp4', imagen: 'multimedia/IMG_1865.JPG' }
 };
 const capa = document.getElementById('fondo-global');
 const reducir = matchMedia('(prefers-reduced-motion: reduce)');
